@@ -13,5 +13,6 @@ In posts, link with root-relative paths (`/`, `/blog`, `/blog/<slug>`). New post
 | How to make an ASCII art GIF | https://ascii-cam.com/blog/how-to-make-an-ascii-art-gif | how to make an ASCII art GIF | /blog, homepage newest-posts list (added by the build), llms.txt |
 | How to make an ASCII art video | https://ascii-cam.com/blog/how-to-make-an-ascii-art-video | how to make an ASCII art video | /blog, homepage newest-posts list (added by the build), llms.txt |
 | How to turn a photo into ASCII art | https://ascii-cam.com/blog/how-to-turn-a-photo-into-ascii-art | how to turn a photo into ASCII art | /blog, homepage newest-posts list (added by the build), llms.txt |
+| ASCII webcam in JavaScript and canvas | https://ascii-cam.com/blog/ascii-art-javascript-canvas-webcam | ASCII art in JavaScript with canvas | /blog, homepage newest-posts list (added by the build), llms.txt |
 
 The React app itself (what visitors see after the JavaScript loads) doesn't link to the blog yet. The link above is in the static HTML that crawlers read and React replaces on load.

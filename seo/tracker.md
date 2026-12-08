@@ -41,6 +41,7 @@ Every shipped change gets a row the day it ships. "Before" is the newest snapsho
 | 2026-11-16 | New post | /blog/how-to-make-an-ascii-art-gif | how to make an ascii art gif | none (new page) | | | | |
 | 2026-11-24 | New post | /blog/how-to-make-an-ascii-art-video | how to make an ascii art video | none (new page) | | | | |
 | 2026-12-01 | New post | /blog/how-to-turn-a-photo-into-ascii-art | how to turn a photo into ascii art | none (new page) | | | | |
+| 2026-12-08 | New post | /blog/ascii-art-javascript-canvas-webcam | ascii art javascript canvas | none (new page) | | | | |
 
 ## Weekly checks
 
