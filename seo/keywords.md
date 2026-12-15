@@ -14,12 +14,13 @@ Status: `idea` (not checked) → `validated` (looked at the real results, a smal
 | /blog/how-to-make-an-ascii-art-video | how to make an ascii art video | ascii video from webcam, ascii art video maker | how-to | live | Small sites rank (javainuse.com, jasperbernaers.com, GitHub scripts), no clear guide for filming yourself, 2026-11-04 |
 | /blog/how-to-turn-a-photo-into-ascii-art | how to turn a photo into ascii art | photo to ascii art, turn picture into ascii art | how-to | live | Mixed results: dreamina.capcut.com (big) plus small blogs and tool pages (wshanshan.github.io, imagen-ai.com, textstudio), 2026-12-01 |
 | /blog/ascii-art-javascript-canvas-webcam | ascii art javascript canvas | webcam to ascii javascript, ascii camera filter javascript | tutorial | live | Small developer posts rank (two Medium tutorials, a GitHub gist, dev.to, collidingScopes/ascii), 2026-11-04 |
+| /blog/ascii-camera-iphone-without-an-app | ascii camera iphone | ascii art camera app, ascii camera without an app | how-to | live | App Store listings dominate, jasperbernaers.com is the one browser option; no page answers "without an app", 2026-11-04 |
 
 ## Queued in seo/topics.md (validated 2026-11-04)
 
 These belong to the queued posts, so no other page should target them. Evidence is in `seo/topics.md`.
 
-- ascii camera iphone (ascii art camera app, ascii camera without an app)
+- none right now
 
 ## Ideas, not yet checked
 
