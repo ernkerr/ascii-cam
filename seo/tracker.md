@@ -43,6 +43,7 @@ Every shipped change gets a row the day it ships. "Before" is the newest snapsho
 | 2026-12-01 | New post | /blog/how-to-turn-a-photo-into-ascii-art | how to turn a photo into ascii art | none (new page) | | | | |
 | 2026-12-08 | New post | /blog/ascii-art-javascript-canvas-webcam | ascii art javascript canvas | none (new page) | | | | |
 | 2026-12-15 | New post | /blog/ascii-camera-iphone-without-an-app | ascii camera iphone | none (new page) | | | | |
+| 2026-12-21 | New post | /blog/binary-webcam-effect | binary webcam effect | none (new page) | | | | |
 
 ## Weekly checks
 
