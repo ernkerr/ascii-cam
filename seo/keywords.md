@@ -16,12 +16,12 @@ Status: `idea` (not checked) → `validated` (looked at the real results, a smal
 | /blog/ascii-art-javascript-canvas-webcam | ascii art javascript canvas | webcam to ascii javascript, ascii camera filter javascript | tutorial | live | Small developer posts rank (two Medium tutorials, a GitHub gist, dev.to, collidingScopes/ascii), 2026-11-04 |
 | /blog/ascii-camera-iphone-without-an-app | ascii camera iphone | ascii art camera app, ascii camera without an app | how-to | live | App Store listings dominate, jasperbernaers.com is the one browser option; no page answers "without an app", 2026-11-04 |
 | /blog/binary-webcam-effect | binary webcam effect | matrix webcam effect, face in binary camera | how-to | live | Small GitHub projects rank (tinykiri/code-cam, Rezmason/matrix mirror mode), no browser how-to for the Binary look, 2026-12-21 |
+| /blog/ascii-art-custom-characters | ascii art custom characters | custom ascii character set, ascii art own characters | how-to | live | RASCII and txtpic (CLI), EmoArt and Image ASCII apps and web converters rank; no browser how-to on ordering a custom set, 2026-11-04 |
 
 ## Queued in seo/topics.md (validated 2026-11-04)
 
 These belong to the queued posts, so no other page should target them. Evidence is in `seo/topics.md`.
 
-- ascii art custom characters (topic 9)
 - ascii art profile picture (topic 10)
 
 ## Ideas, not yet checked
